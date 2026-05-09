@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIREL IDLAN Portfolio</title>
+</head>
+<body>
+
+    <section id="home">
+        <div>
+            <h1 style="background-color:#0CC70F;">MY PORTFOLIO</h1>
+        </div>
+        
+        <nav>
+            <button onclick="showPage('github')">GITHUB</button>
+            <button onclick="showPage('linkedin')">LINKEDIN</button>
+        </nav>
+
+        <div>
+            <img 
+  src="https://firebase.google.com/static/downloads/brand-guidelines/PNG/logo-standard.png" 
+  alt="Firebase Logo"
+  width="120"
+  style="border-radius:10px;"
+>
+            
+            <h2>AIREL IDLAN BIN HAFIZ</h2>
+            <p>I am a curious and ambitious IT student who enjoys technology, cybersecurity, app development, and creative design. I like learning through experimenting, solving problems, and building things on my own. Even when I feel stressed or left behind, I still keep trying to improve myself and explore new skills..</p>
+        </div>
+    </section>
+
+    <section id="github" style="display: none;">
+        <div>
+            <button onclick="showPage('home')">BACK</button>
+            <h1>GITHUB</h1>
+        </div>
+        
+        <div>
+            <h3>Repository</h3>
+            <div>Ayell567/shupp_app1</div>
+            <div>Ayell567/namecard1</div>
+            <div>Ayell567/Dark_app1</div>
+        </div>
+    </section>
+
+    <section id="linkedin" style="display: none;">
+        <div>
+            <button onclick="showPage('home')">BACK</button>
+            <h1>LINKEDIN</h1>
+        </div>
+        
+        <div>
+            <h3>Experience</h3>
+            <div>Designed and developed a daily expense tracker mobile application using Firebase integration</div>
+            
+            <h3>Education</h3>
+            <div>Diploma Information Technology</div>
+
+            <h3>Licenses & certifications</h3>
+            <div>Basic Cybersecurity & OSINT (Self-Learning)</div>
+
+            <h3>Skills</h3>
+            <div>Mobile App Development</div>
+            <div>Cybersecurity Basics</div>
+        </div>
+    </section>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all sections
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('github').style.display = 'none';
+            document.getElementById('linkedin').style.display = 'none';
+            
+            // Show the selected section
+            document.getElementById(pageId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
+
